@@ -14,13 +14,13 @@ Installing applies the theme immediately. Save your work first.
 
 ## Backgrounds
 
-Two original scenes for each of eight worlds, in 1920×1080, plus two 1440×2560 dreamworld compositions for portrait displays. The camera stays locked during each wallpaper loop; fire, water, drifting particles and celestial elements move within the scene. Videos contain no audio.
+All 18 scenes have a matching PNG still and animated MP4 directly in `backgrounds/`. The shared number and name sort each pair together in Omarchy's picker. There are two variations of each of eight worlds plus two Dreamworld portrait compositions.
 
-Each file is 120 seconds, containing four 30-second motion periods, encoded as HEVC Main10. Software playback may use more CPU than hardware decoding. `stills/` contains a WebP alternative for each world; these stay outside the automatic background rotation. To use one instead of video, copy your chosen still into your local theme's backgrounds folder.
+The 16 landscapes are 3840×2160 and the two portraits are 2160×3840. These are AI-upscaled 4K artworks, not native 4K paintings: Real-ESRGAN x4plus enhances the original art before recomposition, with the soft lighting and glow restored. Animation is rendered from layers and procedural tracks at output resolution, rather than upscaling an encoded movie.
 
-The encoded videos retain a faint brightness change at some two-minute file wraps. The short motion periods inside each file remain continuous.
+Each wallpaper video is 30 seconds, HEVC Main10, with one keyframe, a locked camera and no audio. Fire, water, particles and celestial elements move within the scene. Hardware HEVC 10-bit decoding is recommended. There is a very faint texture change once per video-file loop; independent review accepted the measured residuals.
 
-The short campfire intro is matched to the first background. Other backgrounds have no intro. Portrait files are optional; remove them from your own local theme copy if you prefer landscape-only rotation.
+The approved five-second campfire intro is retained unchanged at 1920×1080; it has not been upscaled in this update. It is matched to the first background. Other scenes have no intro. Portrait backgrounds are included alongside landscapes; choose the composition appropriate for your display.
 
 ## Palette and icons
 
