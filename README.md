@@ -1,27 +1,6 @@
 # Outer Wilds
 
-<p align="center"><img src="previews/campfire.webp" width="960" alt="Animated campfire beside the lake in Timber Hearth"></p>
-
 A dark Omarchy theme with deep navy space, warm campfire orange, river teal and nebula violet. Original animated fan art inspired by Outer Wilds.
-
-## Worlds
-
-Choose a thumbnail to open its full 4K still. Both variations and the Dreamworld portrait compositions are included in the background picker.
-
-<table>
-<tr>
-<td align="center"><a href="backgrounds/01-timber-hearth-a.png"><img src="previews/timber-hearth.jpg" width="240" alt="Timber Hearth"></a><br>Timber Hearth</td>
-<td align="center"><a href="backgrounds/02-ash-twin-a.png"><img src="previews/ash-twin.jpg" width="240" alt="Ash Twin"></a><br>Ash Twin</td>
-<td align="center"><a href="backgrounds/03-brittle-hollow-a.png"><img src="previews/brittle-hollow.jpg" width="240" alt="Brittle Hollow"></a><br>Brittle Hollow</td>
-<td align="center"><a href="backgrounds/04-sun-station-a.png"><img src="previews/sun-station.jpg" width="240" alt="Sun Station"></a><br>Sun Station</td>
-</tr>
-<tr>
-<td align="center"><a href="backgrounds/05-ember-twin-a.png"><img src="previews/ember-twin.jpg" width="240" alt="Ember Twin"></a><br>Ember Twin</td>
-<td align="center"><a href="backgrounds/06-attlerock-a.png"><img src="previews/attlerock.jpg" width="240" alt="Attlerock"></a><br>Attlerock</td>
-<td align="center"><a href="backgrounds/07-scout-a.png"><img src="previews/scout.jpg" width="240" alt="Scout"></a><br>Scout</td>
-<td align="center"><a href="backgrounds/08-dreamworld-a.png"><img src="previews/dreamworld.jpg" width="240" alt="Dreamworld"></a><br>Dreamworld</td>
-</tr>
-</table>
 
 ## Install
 
