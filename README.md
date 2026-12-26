@@ -23,6 +23,12 @@ Choose a thumbnail to open its full 4K still. Both variations and the Dreamworld
 </tr>
 </table>
 
+## Ten more views
+
+[Interloper at perihelion](backgrounds/09-interloper-perihelion.png) · [Inside the Interloper](backgrounds/10-interloper-core.png) · [The orbits](backgrounds/11-orbits.png) · [Giant’s Deep](backgrounds/12-giants-deep.png) · [The Stranger](backgrounds/13-stranger-eclipse.png)
+
+[The river overhead](backgrounds/14-stranger-river.png) · [The dam](backgrounds/15-stranger-dam.png) · [Dream hall](backgrounds/16-dreamworld-flame.png) · [Dark Bramble](backgrounds/17-dark-bramble.png) · [Quantum Moon](backgrounds/18-quantum-moon.png)
+
 ## Install
 
 Requires Omarchy 4.6 or newer, which plays a still's intro and loop from `backgrounds/intros/` and `backgrounds/loops/`.
@@ -35,11 +41,11 @@ Installing applies the theme immediately. Save your work first.
 
 ## Backgrounds
 
-`backgrounds/` holds only the 18 PNG stills, so the picker lists stills. Each still has its motion in `backgrounds/loops/` under the same name (`loops/01-timber-hearth-a.mp4` for `01-timber-hearth-a.png`), which Omarchy plays continuously in the still's place on AC power and falls back to the still on battery or with animations off. A still can also have an intro in `backgrounds/intros/` under the same name, played when that background or the theme is selected. There are two variations of each of eight worlds plus two Dreamworld portrait compositions.
+`backgrounds/` holds 28 PNG stills, so the picker lists stills. Each still has its motion in `backgrounds/loops/` under the same name (`loops/01-timber-hearth-a.mp4` for `01-timber-hearth-a.png`), which Omarchy plays continuously in the still's place on AC power and falls back to the still on battery or with animations off. A still can also have an intro in `backgrounds/intros/` under the same name, played when that background or the theme is selected. The original set has sixteen landscapes and two Dreamworld portraits. Numbers 09 through 18 add ten landscapes, each in a different style.
 
-The 16 landscapes are 3840×2160 and the two portraits are 2160×3840. These are AI-upscaled 4K artworks, not native 4K paintings: Real-ESRGAN x4plus enhances the original art before recomposition, with the soft lighting and glow restored. Animation is rendered from layers and procedural tracks, rather than upscaling an encoded movie.
+The 26 landscapes are 3840×2160 and the two portraits are 2160×3840. The original set uses Real-ESRGAN x4plus and recomposition. The ten new landscapes use a Lanczos enlargement of original AI-assisted artwork with procedural layers rendered at the output size. A still shows the opening moment of its loop.
 
-Each loop is 30 seconds of H.264 at 1920×1080 (1080×1920 for the portraits), 8-bit BT.709, with one keyframe, no B-frames, a locked camera and no audio. Its first frame is its still, and its last frame leads back into it. Fire, water, particles and celestial elements move within the scene. There is a very faint texture change once per loop; independent review accepted the measured residuals.
+Each loop is 30 seconds of H.264 at 1920×1080 (1080×1920 for the portraits), 8-bit BT.709, with one keyframe, no B-frames, a locked camera and no audio. Its first frame is its still, and its last frame leads back into it. Fire, water, particles and celestial elements move within the scene. Compression can cause a faint change in texture at the loop boundary.
 
 The approved five-second campfire intro is retained at 1920×1080, re-encoded to the same H.264 format with its picture unchanged. It is matched to the first background. Other scenes have no intro. Portrait backgrounds are included alongside landscapes; choose the composition appropriate for your display.
 
